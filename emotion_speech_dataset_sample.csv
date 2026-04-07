@@ -1,0 +1,6 @@
+file_name,emotion,actor_id,gender,duration_sec,mfcc_mean,pitch_mean
+sample1.wav,happy,1,female,3.2,0.45,210
+sample2.wav,sad,2,male,2.8,0.32,180
+sample3.wav,angry,3,female,3.5,0.67,250
+sample4.wav,neutral,4,male,2.9,0.4,200
+sample5.wav,fear,5,female,3.1,0.55,230
